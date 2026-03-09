@@ -1,0 +1,54 @@
+.chip {
+  align-items: center;
+  border-radius: var(--radius-rounded);
+  display: inline-flex;
+  font-size: 0.875rem;
+  gap: var(--gap-xs);
+  line-height: 1.25rem;
+}
+
+.chip-size-medium {
+  padding: var(--padding-compact) var(--padding-comfortable);
+}
+
+.chip-size-small {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  padding: var(--padding-tight) var(--padding-default);
+}
+
+.chip-variant-default {
+  background: var(--color-bg-subtle);
+  color: var(--color-text-body);
+}
+
+.chip-variant-success {
+  background: var(--color-bg-success);
+  color: var(--color-text-body);
+}
+
+.chip-variant-error {
+  background: var(--color-bg-error);
+  color: var(--color-text-error);
+}
+
+.chip-variant-info {
+  background: var(--color-blue-100);
+  color: var(--color-blue-500);
+}
+
+.chip-icon {
+  display: inline-flex;
+}
+
+.chip-label {
+  white-space: nowrap;
+}
+
+.chip-dismiss {
+  all: unset;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 1rem;
+  line-height: 1;
+}

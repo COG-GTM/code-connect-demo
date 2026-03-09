@@ -1,0 +1,9 @@
+{
+  "codeConnect": {
+    "include": ["src/ui/**/*"],
+    "parser": "react",
+    "paths": {
+      "ui": ["src/ui"]
+    }
+  }
+}

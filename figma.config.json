@@ -2,6 +2,9 @@
   "codeConnect": {
     "include": ["src/ui/**/*"],
     "parser": "react",
+    "paths": {
+      "ui": ["src/ui"]
+    },
     "documentUrlSubstitutions": {
       "<FIGMA_BUTTON>": "https://www.figma.com/file/SS2xN8AagXT0ofpo8PNIp9?node-id=9215-9074",
       "<FIGMA_ICON_BUTTON>": "https://www.figma.com/file/SS2xN8AagXT0ofpo8PNIp9?node-id=9215-9232",
